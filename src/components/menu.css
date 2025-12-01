@@ -1,0 +1,159 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+.my-special-col{
+    border: 2px solid rgb(125, 118, 118) !important; 
+    padding-left: 2em;
+    padding-right: 2em;
+    height: 90%;
+    border-radius: 15px;
+
+     box-shadow: 1.5px 1px 1.5px white, inset 2px 1px 4px gold; 
+     display: flex;
+     flex-direction: column;
+     gap:0.8em;
+     z-index: 100;
+    /* background: transparent !important; */
+
+}
+
+.my-special-col:hover{
+      box-shadow:  inset 1.5px 1px 1.5px gold,2px 1px 4px white;
+
+}
+
+
+.my-special-row{
+     /* border: 1px solid white !important;  */
+     height: 100%;
+    
+    position:relative;
+    top:1.8em;
+    gap:1.5em;
+    padding-left: 2em;
+    padding-right: 2em;
+    /* background: transparent !important; */
+    z-index: 2;
+    overflow: hidden;
+    
+
+
+}
+/* A subtle glowing pattern under the whole site */
+.my-special-container::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  background: radial-gradient(rgba(255,255,255,0.08), transparent 80%);
+  pointer-events: none;
+  animation: rotateGlow 15s linear infinite;
+}
+
+@keyframes rotateGlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.my-special-container{
+
+    height:35em;
+    width: 85em !important ;
+    border: 1px solid rgba(255, 255, 255, 0.63);
+    box-shadow: 1px 1px 20px rgba(255, 255, 255, 0.63) ;
+    margin-top:3.8%;
+    margin-bottom: 3.8%;
+    background-color: black;
+    z-index: 4;
+    border-radius: 10px;
+}
+
+.my-special-container:hover{
+      box-shadow: 1px 1px 20px rgba(255, 217, 0, 0.726) ;
+
+}
+.my-special-special-col{
+  overflow: hidden !important;
+  z-index: 10 !important;
+  padding: 0px !important;
+}
+.myimg{
+  border: 1px solid ;
+ 
+  width:101%;
+  position: relative;
+  border-radius: 20px;
+  mask-image: linear-gradient(to left, rgb(0, 0, 0) 60%, transparent 100%);
+  
+
+  margin: 0px;
+  z-index: -1 !important;
+}
+.myspan{
+  z-index: 1000;
+  border: 1px solid white;
+}
+.anotherimg{
+  height: 150%;
+  
+}
+
+.my-second-special-conatainer{
+    
+    height:14% !important;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    overflow: hidden;
+}
+.important{
+  z-index: 10000;
+  font-family: 'Anton', sans-serif;
+    background: linear-gradient(90deg, #ff4d4d, #ffd700);
+  color: transparent;
+
+  /* Standard property (required by linters, even if not fully supported) */
+  background-clip: text;
+
+  /* WebKit property (actually works) */
+  -webkit-background-clip: text;
+  animation : ooo 2s linear infinite;
+  font-size: 1.5em;
+
+  
+
+
+}
+
+@keyframes ooo{
+  from{opacity: 0.01;}
+  to{opacity:0.99}
+
+}
+.bang{
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 2px;
+  color: white;
+  position: relative;
+  left:0.8em;
+  bottom: 0.5em;
+  background: linear-gradient(90deg,#d4d4c4da,#ddd);
+  color: transparent;
+  background-clip: text;
+  font-size: 2.4em;
+}
+
+.myhand{
+  /* border: 1px solid rgb(219, 2, 2) !important; */
+  width:102% !important;
+  height: 22% !important;
+  position: relative;
+  top:2px;
+}

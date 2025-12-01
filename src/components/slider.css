@@ -1,0 +1,88 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700&display=swap');
+.hero-img {
+  height: 750px;
+  object-fit: cover;
+  filter: brightness(0.85);
+  z-index: 100;
+}
+
+.carousel-caption h3 {
+color:#ebd08e n !important;
+text-shadow: 3px 1px 1px rgba(0, 0, 0, 0.562) !important;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+  /* transition: transform 0.6s ease !important; */
+  /* transform:translate(0,100px) !important; */
+  animation: move  0.7s linear 1; 
+  transform: scale(1.2);
+
+
+
+  
+}
+@keyframes move{
+    from{
+        transform:translate(0,20px) !important;
+        opacity: 0.1;
+        transform: scale(0.8);
+        
+    }
+    to{
+        transform:translate(0,1px);
+        opacity: 0.9;
+        transform: scale(1.2);
+        
+
+    }
+}
+
+.carousel-caption p {
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.562) !important;
+  font-size: 0.9rem;
+  text-shadow: 0px 0px 10px rgba(0,0,0,0.8);
+  animation:alsomove 0.7s linear 1;
+  font-family: 'Montserrat', sans-serif;
+}
+@keyframes alsomove{
+    from{
+        opacity:0.1;
+        transform: translate(0px,10px);
+
+    }
+    to{
+        opacity:1;
+        transform: translate(0px,0px);
+
+    }
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2%;
+    background-color: transparent;
+}
+
+.button{
+    background-color: transparent;
+    border: 1px solid rgba(128, 128, 128, 0.943);
+    border-radius: 20px;
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.674)
+    , inset 1px 1px 1px rgba(128, 128, 128, 0.845);
+    height:40% !important;
+    width:20%;
+    color: #ebd08e;
+    text-transform: uppercase;
+    font-family: 'Bebas Neue', sans-serif !important;
+    letter-spacing: 1.5px ;
+}
+
+.button:hover{
+    color: aliceblue;
+    background: linear-gradient(0deg, #ebd18e8a, #dddddd4a);
+
+
+}

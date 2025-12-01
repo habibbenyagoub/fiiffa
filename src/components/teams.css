@@ -1,0 +1,116 @@
+.me-container{
+    border: 1px solid white  !important;
+    width:100% !important;
+    
+    
+}
+.row{
+    border: 1px solid rgba(220, 208, 208, 0.187) !important;
+    height:4em;
+}
+
+.col{
+    border: 0px solid rgba(220, 208, 208, 0.368)  !important;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.me-container .roww {
+    height : 4em;
+    background-color:#ffd97a ;
+}
+.chilsea{
+    width:5rem;
+    height:3rem;
+}
+.bayern{
+    width:3.5rem;
+    height:3rem;
+}
+.mancity{
+    width:3rem;
+    height:3rem;
+}
+.barca{
+    width:3rem;
+    height:3rem;
+}
+
+.real{
+    width:2.3rem;
+    height:3.3rem;
+}
+
+.psg{
+    width:4.5rem;
+    height:3.7rem;
+}
+
+.muni{
+    width:rem;
+    height:3.3rem;
+}
+
+.atm{
+    width:rem;
+    height:3.3rem;
+}
+
+.icontrol{
+    width:2.3rem;
+    height:3.3rem;
+}
+.liv{
+    width:rem;
+    height:3.3rem;
+}
+.control{
+    height: 4rem;
+}
+.ea{
+    background-color:#dacfcf ;
+    border-left: 1px solid yellow ;
+    border-right: 1px solid yellow ;
+    
+   display: flex;
+    justify-content: center;
+    align-items: center; 
+    overflow: visible;
+    background-color:#dacfcf ;
+ 
+}
+
+@keyframes rotateGlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.eaa{
+    height:4rem;
+    background: radial-gradient(#dacfcf , transparent 50%);
+    pointer-events: none;
+    animation: rotateGlow 20s linear infinite;
+}
+.EA{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+
+
+
+}
+.wcup{
+    height:4rem;
+    width:3rem;
+
+}
+
+
+
+
+
+ .col:hover{
+    background-color: rgba(82, 77, 77, 0.205);
+    
+}

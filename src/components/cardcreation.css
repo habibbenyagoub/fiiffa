@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700&display=swap');
+/* Hover animation */
+.fifa-card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  filter: brightness(1.08);
+}
+
+
+
+
+.fifa-card {
+  width: 210px;
+  padding: 15px;
+  border-radius: 30px 30px 12px 12px;
+
+  /* Gold metallic gradient */
+  background: linear-gradient(180deg, #f7d77e, #c6a356);
+
+  /* 3D bevel effect */
+  border: 2px solid rgba(255,255,255,0.4);
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.35),           /* Outer shadow */
+    inset 0 0 12px rgba(255,255,255,0.25), /* Inner glow */
+    inset 0 0 25px rgba(0,0,0,0.35);       /* Inner depth */
+
+  text-align: center;
+  transition: 0.3s ease;
+  cursor: pointer;}
+
+
+
+
+
+
+/* ----------- Rating & Position ----------- */
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.rating {
+  font-size: 32px;
+  font-family: 'Bebas Neue', sans-serif;
+  color: #111;
+}
+
+.position {
+  font-size: 20px;
+  font-family: 'Bebas Neue', sans-serif;
+  color: #111;
+}
+
+/* ----------- Player Image ----------- */
+.player-photo {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  margin: 5px 0;
+}
+
+/* ----------- Player Name ----------- */
+.player-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+  color: #111;
+  margin: 5px 0;
+  position:relative;
+  top:20px;
+}
+
+/* ----------- Nation + Club Logos ----------- */
+.card-logos {
+
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 5px 0;
+  border: 1px solid balck !important;
+  height:2rem;
+  overflow: visible;
+  position:relative;
+  right:4rem;
+  top:1.5rem;
+}
+
+.card-logos img {
+  width: 18px;
+  height: 18px;
+
+  object-fit: contain;
+}
+
+/* ----------- Stats Section ----------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 10px;
+  color: #111;
+  font-size: 14px;
+}
+
+.stats-grid div {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 8px;
+}
+
+/* Slight style for stat labels */
+.stat-label {
+  font-weight: 700;
+}
